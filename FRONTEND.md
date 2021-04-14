@@ -1,4 +1,4 @@
-# Landing Page #33
+# Landing Page
 * Navbar - render different if user is logged in
 * Slide with incoming movies
 * Repertoire with Date Picker
