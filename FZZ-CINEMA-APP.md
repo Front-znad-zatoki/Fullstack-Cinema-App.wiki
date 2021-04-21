@@ -22,7 +22,7 @@ Welcome to our cinemas wiki.
 
 ### Description<a name="desc"></a>
 
-An app created to manage a group of cinemas all around the globe. 
+An app created to manage a group of cinemas all around the globe. You can check out our basic Figmas here: https://www.figma.com/file/psHqdh69rk7fJNRM1EAkNd/Cinema-FZZ?node-id=4412%3A3065
 
 ### Manual<a name="manual"></a>
 
